@@ -1,5 +1,5 @@
 {
-  "name": "Synthwave",
+  "name": "SynthChan",
   "authorName": "oghaki",
   "authorTrip": "Tripfags can die.",
   "replyOp": "1.0",
