@@ -1,8 +1,8 @@
 ```
 {
   "name": "Tokyo Night",
-  "authorName": "nakadachi",
-  "authorTrip": "",
+  "authorName": "radicalPolio",
+  "authorTrip": "boo!",
   "replyOp": "1.0",
   "navOp": "0.9",
   "mainColor": "1a1b26",
@@ -19,7 +19,7 @@
   "headerLHColor": "f7768e",
   "linkColor": "7aa2f7",
   "linkHColor": "7dcfff",
-  "qlColor": "73daca",
+  "qlColor": "f7768e",
   "nameColor": "f7768e",
   "tripColor": "ff9e64",
   "titleColor": "9ece6a",
