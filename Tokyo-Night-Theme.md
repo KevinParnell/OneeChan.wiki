@@ -1,9 +1,6 @@
-Json for a Tokyo Night theme I made!
-
-```
 {
   "name": "Tokyo Night",
-  "authorName": "nakadachi", 
+  "authorName": "nakadachi",
   "authorTrip": "",
   "replyOp": "1.0",
   "navOp": "0.9",
@@ -21,7 +18,7 @@ Json for a Tokyo Night theme I made!
   "headerLHColor": "f7768e",
   "linkColor": "7aa2f7",
   "linkHColor": "7dcfff",
-  "qlColor": "a9b1d6",
+  "qlColor": "73daca",
   "nameColor": "f7768e",
   "tripColor": "ff9e64",
   "titleColor": "9ece6a",
@@ -35,4 +32,3 @@ Json for a Tokyo Night theme I made!
   "replyslctColor": "c0caf5",
   "customCSS": ".reply { box-shadow: -2px 2px 2px rgba(0,0,0,.15); border-left: 2px solid #7aa2f7; }"
 }
-```
