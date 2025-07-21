@@ -1,3 +1,4 @@
+```
 {
   "name": "Tokyo Night",
   "authorName": "nakadachi",
@@ -32,3 +33,4 @@
   "replyslctColor": "c0caf5",
   "customCSS": ".reply { box-shadow: -2px 2px 2px rgba(0,0,0,.15); border-left: 2px solid #7aa2f7; }"
 }
+```
