@@ -1,8 +1,8 @@
 ```
 {
   "name": "Tokyo Night",
-  "authorName": "radicalPolio",
-  "authorTrip": "boo!",
+  "authorName": "nakadachi",
+  "authorTrip": "",
   "replyOp": "1.0",
   "navOp": "0.9",
   "mainColor": "1a1b26",
